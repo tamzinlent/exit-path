@@ -1,67 +1,40 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en-GB">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Tell it what you are building and it plans the road to launch."
+      content="Tell it what you're building and it plans the road to launch."
     />
+    <meta name="theme-color" content="#ffd92e" />
     <title>Exit Path · Tamzin Lent</title>
+    <link rel="icon" href="./favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500&display=swap"
     />
-    <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <div id="home">
-      <div id="fullw" class="rw r-cs">
-        <section class="cs on" id="exitpath">
-          <canvas class="csb" aria-hidden="true"></canvas>
-          <h2>Exit Path, 2024</h2>
-          <div class="mbw">
-            <div class="wyt two">
-              <figure>
-                <img
-                  src="assets/m-exit1.webp"
-                  alt="Exit Path planning a dating app for dogs, and the road to the exit"
-                  loading="lazy"
-                  draggable="false"
-                />
-              </figure>
-              <figure>
-                <img src="assets/m-exit2.webp" alt="" loading="lazy" draggable="false" />
-              </figure>
-            </div>
-          </div>
-          <div class="csw">
-            <div class="xp" id="xp">
-              <div class="xp-top"></div>
-              <div class="xp-road"></div>
-              <div class="xp-cs">
-                <div class="xp-c" aria-live="polite"></div>
-                <div class="xp-d"></div>
-                <div class="xp-g"></div>
-              </div>
-            </div>
-          </div>
-          <div class="cst">
-            <small>A co-pilot for founders</small>
-            <p class="big">
-              You told Exit Path what you were making and it planned your milestones, your schedule
-              and your day, and gave you games to play when you’d had enough. Change the red words
-              and it plans again.
-            </p>
-            <button type="button" class="pill csf" data-full="exitpath">
-              <span class="nm">Open it full screen</span><span class="mb">Have a go</span>
-            </button>
-          </div>
-        </section>
+    <main>
+      <header>
+        <h1>Exit Path</h1>
+        <p>
+          A co-pilot for founders. Tell it what you’re making and it plans your milestones and your
+          day, and gives you games to play when you’ve had enough. Change the red words and it plans
+          again.
+        </p>
+      </header>
+      <section id="sentence" aria-label="Your project"></section>
+      <section id="road" aria-label="Your milestones"></section>
+      <div class="cards">
+        <section id="milestone" aria-label="This milestone" aria-live="polite"></section>
+        <section id="today" aria-label="Today"></section>
+        <section id="games" aria-label="Games"></section>
       </div>
-    </div>
-    <script src="js/exit-path.js"></script>
+    </main>
+    <script type="module" src="./src/main.ts"></script>
   </body>
 </html>
